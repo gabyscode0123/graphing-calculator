@@ -1,4 +1,4 @@
-# gc
+# Graphing Calculator
 
 A Flutter graphing calculator with a glossy Frutiger Aero inspired interface.
 
