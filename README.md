@@ -1,6 +1,6 @@
 # Graphing Calculator
 
-A Flutter graphing calculator with a glossy Frutiger Aero inspired interface.
+A single-screen graphing calculator app with glassy panels, aqua gradients, and clear inline validation.
 
 ## Features
 
