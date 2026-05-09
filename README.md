@@ -1,7 +1,3 @@
-# Graphing Calculator
-
-A single-screen graphing calculator app with glassy panels, aqua gradients, and clear inline validation.
-
 ## Features
 
 - Graphs equations written in terms of `x`
