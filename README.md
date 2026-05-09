@@ -46,9 +46,3 @@ flutter run
 flutter analyze
 flutter test
 ```
-
-## GitHub Upload
-
-The `github/` folder is intended to contain the clean project copy for upload.
-It includes the source code, Flutter platform folders, tests, configuration,
-and this README.
